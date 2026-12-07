@@ -1,0 +1,4 @@
+{
+  "name": "calculator",
+  "arguments": "{\"operation\":\"multiply\",\"a\":6,\"b\":7}"
+}

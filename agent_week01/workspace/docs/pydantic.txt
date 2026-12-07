@@ -1,0 +1,2 @@
+Pydantic 的 BaseModel 可以验证 Agent 工具参数。
+Field 可以限制参数范围，ValidationError 用于报告参数错误。

@@ -1,0 +1,24 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# Python 虚拟环境
+.venv/
+venv/
+
+# 环境配置
+.env
+.env.*
+!.env.example
+
+# 测试缓存
+.pytest_cache/
+.coverage
+
+# 日志
+logs/
+*.log
+
+# 编辑器配置
+.vscode/
+.idea/
