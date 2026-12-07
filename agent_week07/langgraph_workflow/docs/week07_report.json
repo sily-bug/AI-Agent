@@ -1,0 +1,167 @@
+{
+  "week": 7,
+  "total_scenarios": 8,
+  "passed_scenarios": 8,
+  "results": [
+    {
+      "scenario": "greeting",
+      "request_id": "f0929d3b7f834894b3433ee362a607c2",
+      "status": "completed",
+      "error_code": null,
+      "answer": "你好，可以查询商品信息。",
+      "model_calls": 1,
+      "model_attempts": 1,
+      "tool_rounds": 0,
+      "tool_messages": 0,
+      "tool_call_ids": [],
+      "events": [
+        "validate_request",
+        "call_model",
+        "finish_answer"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "product",
+      "request_id": "b352dda79cf043c5bbd66f4dde315a92",
+      "status": "completed",
+      "error_code": null,
+      "answer": "商品资料查询完成。",
+      "model_calls": 2,
+      "model_attempts": 2,
+      "tool_rounds": 1,
+      "tool_messages": 1,
+      "tool_call_ids": [
+        "p001"
+      ],
+      "events": [
+        "validate_request",
+        "call_model",
+        "execute_tools",
+        "call_model",
+        "finish_answer"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "two_tools",
+      "request_id": "b46fd13de5f64d97be0e754be45bbe9e",
+      "status": "completed",
+      "error_code": null,
+      "answer": "两项资料查询完成。",
+      "model_calls": 2,
+      "model_attempts": 2,
+      "tool_rounds": 1,
+      "tool_messages": 2,
+      "tool_call_ids": [
+        "p002",
+        "r002"
+      ],
+      "events": [
+        "validate_request",
+        "call_model",
+        "execute_tools",
+        "call_model",
+        "finish_answer"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "unauthorized",
+      "request_id": "b9a946f85884467c9ff8487f6e149469",
+      "status": "tool_rejected",
+      "error_code": "tool_not_allowed",
+      "answer": "请求包含不允许或不合法的工具调用，未执行本批次工具。",
+      "model_calls": 1,
+      "model_attempts": 1,
+      "tool_rounds": 0,
+      "tool_messages": 1,
+      "tool_call_ids": [
+        "illegal001"
+      ],
+      "events": [
+        "validate_request",
+        "call_model",
+        "reject_tools",
+        "finish_tool_error"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "invalid_args",
+      "request_id": "6289a603f44f469498df5634f4dc7115",
+      "status": "tool_rejected",
+      "error_code": "invalid_tool_arguments",
+      "answer": "请求包含不允许或不合法的工具调用，未执行本批次工具。",
+      "model_calls": 1,
+      "model_attempts": 1,
+      "tool_rounds": 0,
+      "tool_messages": 1,
+      "tool_call_ids": [
+        "bad001"
+      ],
+      "events": [
+        "validate_request",
+        "call_model",
+        "reject_tools",
+        "finish_tool_error"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "tool_limit",
+      "request_id": "452b139478bb4d39b996e1f464d08df3",
+      "status": "tool_limit",
+      "error_code": null,
+      "answer": "任务已达到允许的工具调用轮次上限，未继续执行。",
+      "model_calls": 2,
+      "model_attempts": 2,
+      "tool_rounds": 1,
+      "tool_messages": 2,
+      "tool_call_ids": [
+        "first001",
+        "blocked002"
+      ],
+      "events": [
+        "validate_request",
+        "call_model",
+        "execute_tools",
+        "call_model",
+        "finish_tool_limit"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "transient_recovery",
+      "request_id": "87fbfde5bcee4c56b5ce675d31afebc8",
+      "status": "completed",
+      "error_code": null,
+      "answer": "模型恢复正常。",
+      "model_calls": 1,
+      "model_attempts": 2,
+      "tool_rounds": 0,
+      "tool_messages": 0,
+      "tool_call_ids": [],
+      "events": [
+        "validate_request",
+        "call_model",
+        "finish_answer"
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "empty_request",
+      "request_id": "d1d90ef86cc2468c82dcaeee12203206",
+      "status": "invalid_request",
+      "error_code": "invalid_input",
+      "answer": "请求参数不合法。",
+      "model_calls": 0,
+      "model_attempts": 0,
+      "tool_rounds": 0,
+      "tool_messages": 0,
+      "tool_call_ids": [],
+      "events": [],
+      "passed": true
+    }
+  ]
+}

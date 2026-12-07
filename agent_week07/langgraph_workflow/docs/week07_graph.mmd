@@ -1,0 +1,30 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	validate_request(validate_request)
+	call_model(call_model)
+	execute_tools(execute_tools)
+	finish_answer(finish_answer)
+	finish_invalid(finish_invalid)
+	finish_tool_limit(finish_tool_limit)
+	finish_tool_error(finish_tool_error)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> validate_request;
+	call_model -. &nbsp;tools&nbsp; .-> execute_tools;
+	call_model -. &nbsp;finish&nbsp; .-> finish_answer;
+	call_model -. &nbsp;invalid&nbsp; .-> finish_invalid;
+	call_model -. &nbsp;limit&nbsp; .-> finish_tool_limit;
+	execute_tools -. &nbsp;model&nbsp; .-> call_model;
+	execute_tools -. &nbsp;error&nbsp; .-> finish_tool_error;
+	validate_request --> call_model;
+	finish_answer --> __end__;
+	finish_invalid --> __end__;
+	finish_tool_error --> __end__;
+	finish_tool_limit --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

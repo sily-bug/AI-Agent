@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "type": "offline_mock_not_real_llm",
+    "repeats_per_case": 3,
+    "cases": [
+      "PO-1024",
+      "PO-1025",
+      "PO-1026"
+    ],
+    "pricing": "not measured"
+  },
+  "summary": [
+    {
+      "mode": "single_serial",
+      "cases": 3,
+      "runs": 9,
+      "task_success_rate": 1.0,
+      "median_latency_ms": 122.81,
+      "mean_mock_model_calls": 2,
+      "input_tokens": null,
+      "output_tokens": null,
+      "api_cost_usd": null
+    },
+    {
+      "mode": "single_parallel",
+      "cases": 3,
+      "runs": 9,
+      "task_success_rate": 1.0,
+      "median_latency_ms": 62.76,
+      "mean_mock_model_calls": 2,
+      "input_tokens": null,
+      "output_tokens": null,
+      "api_cost_usd": null
+    },
+    {
+      "mode": "multi_parallel",
+      "cases": 3,
+      "runs": 9,
+      "task_success_rate": 1.0,
+      "median_latency_ms": 90.39,
+      "mean_mock_model_calls": 6,
+      "input_tokens": null,
+      "output_tokens": null,
+      "api_cost_usd": null
+    }
+  ]
+}
